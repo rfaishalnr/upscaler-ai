@@ -2,6 +2,8 @@
 
 A Windows desktop app that upscales images with Real-ESRGAN. Pick an image, choose a model, and review the result with a before/after slider before you save it.
 
+![Tampilan utama](ss/img-1.png)
+
 ## Features
 
 - **Before/after slider**: drag the divider to compare the original and the upscaled image.
