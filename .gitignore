@@ -3,7 +3,6 @@ dist/
 temp/
 input/
 output/
-ss/
 history.json
 realesrgan/
 __pycache__/
