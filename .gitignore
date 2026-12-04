@@ -1,0 +1,14 @@
+build/
+dist/
+temp/
+input/
+output/
+ss/
+history.json
+realesrgan/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.exe
+*.zip
